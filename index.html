@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let list = {
+    val:200,
+    next:{
+        val:300,
+        next:{
+            val:400,
+            next:{
+                val:500,
+                next:null
+            }
+        }
+    }
+}
+console.log(list)
+let currentNode = list;
+//add node
+// console.log('current',currentNode.next)
+// let counter = 1;
+// while(counter<2){
+    
+    
+//     currentNode = currentNode.next;
+//     counter++;
+// }
+// console.log({currentNode})
+// let nextNode = currentNode.next;
+// currentNode.next = {
+//     val : 4000,
+//     next : nextNode
+// }
+// end of add node
+
+// delete node
+console.log('current',currentNode.next)
+let counter = 1;
+while(counter<2){
+    
+    currentNode = currentNode.next;
+    counter++;
+}
+console.log({currentNode})
+let nextNode = currentNode.next.next;
+console.log({nextNode})
+currentNode.next = nextNode;
+
+//end of delete node
+console.log(list)
+    </script>
+</body>
+</html>
